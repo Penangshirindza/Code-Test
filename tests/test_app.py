@@ -4,7 +4,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from app import app, build_stats, load_trucks, maintenance_status
+from app import app
+from fleet_data import build_stats, load_trucks, maintenance_status
 
 
 def test_load_trucks_parses_types():
