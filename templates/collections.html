@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections &amp; BI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <header>
+    <nav class="topnav">
+      <a href="/">Fleet</a>
+      <a href="/collections" class="active">Collections</a>
+      <a href="/recon">Monthly Recon</a>
+    </nav>
+    <h1>Collections &amp; BI Analysis</h1>
+    <p class="subtitle">Capture tonnage collections from Excel and analyze driver / truck / route performance</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Upload collections (.xlsx)</h2>
+      <p class="hint">
+        Columns required (any order): <code>Date</code>, <code>Driver</code>,
+        <code>Truck Reg</code>, <code>Tons Collected</code>, <code>Route</code>.
+      </p>
+      <form id="upload-form">
+        <input type="file" id="file-input" accept=".xlsx" required>
+        <button type="submit">Upload</button>
+      </form>
+      <div id="upload-result"></div>
+    </section>
+
+    <section class="table-controls-row">
+      <label for="year-filter">Year:</label>
+      <input type="number" id="year-filter" placeholder="e.g. 2026" style="width:90px">
+      <label for="month-filter">Month:</label>
+      <select id="month-filter">
+        <option value="">All</option>
+        <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option>
+        <option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
+        <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option>
+        <option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
+      </select>
+      <button id="apply-filter">Apply</button>
+    </section>
+
+    <section class="stats-grid" id="bi-stats"></section>
+
+    <section class="charts-grid">
+      <div class="chart-card"><canvas id="chart-by-driver"></canvas></div>
+      <div class="chart-card"><canvas id="chart-by-truck"></canvas></div>
+      <div class="chart-card"><canvas id="chart-by-route"></canvas></div>
+      <div class="chart-card"><canvas id="chart-trend"></canvas></div>
+    </section>
+
+    <section class="table-section">
+      <h2>Records</h2>
+      <table id="collections-table">
+        <thead>
+          <tr>
+            <th>Date</th><th>Driver</th><th>Truck Reg</th><th>Tons Collected</th><th>Route</th>
+          </tr>
+        </thead>
+        <tbody id="collections-table-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='collections.js') }}"></script>
+</body>
+</html>

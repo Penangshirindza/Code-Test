@@ -1,0 +1,11 @@
+truck_id,make,model,year,driver,status,mileage,fuel_type,fuel_efficiency_mpg,cargo_capacity_tons,cargo_current_tons,current_location,route,last_maintenance,next_maintenance_due
+GP 458-921,Isuzu,FVZ 1400,2021,Thabo Mokoena,active,182340,diesel,7.2,24,12.0,Johannesburg,Johannesburg-Pretoria,2026-06-01,2026-09-01
+GP 621-334,Hino,500 Series,2019,Sipho Dlamini,active,254110,diesel,6.8,28,14.5,Pretoria,Pretoria-Polokwane,2026-05-15,2026-08-15
+MP 784-216,UD Trucks,Quon,2022,Lerato Molefe,active,98230,diesel,7.5,25,10.2,Witbank,Witbank-Johannesburg,2026-08-10,2026-11-10
+GP 315-778,Mercedes-Benz,Actros,2020,Kabelo Ndlovu,active,301250,diesel,7.0,30,16.8,Johannesburg,Johannesburg-Vereeniging,2026-04-20,2026-07-20
+NW 592-441,Scania,P-series,2023,Brian Maseko,active,45210,diesel,7.8,22,9.4,Rustenburg,Rustenburg-Pretoria,2026-07-01,2026-10-01
+GP 847-603,Volvo,FMX,2018,Mpho Khumalo,active,412300,diesel,6.2,28,13.6,Pretoria,Pretoria-Johannesburg,2026-03-10,2026-08-28
+MP 463-829,MAN,TGS,2021,Tshepo Radebe,maintenance,167880,diesel,7.1,29,0,Middelburg,Middelburg-Pretoria,2026-08-12,2026-08-30
+GP 729-154,FAW,J6,2020,Sello Moagi,active,220150,diesel,6.9,26,15.0,Johannesburg,Johannesburg-Springs,2026-05-28,2026-08-28
+NW 381-967,Isuzu,FTR,2022,Neo Mthembu,active,76340,diesel,7.6,24,11.3,Brits,Brits-Johannesburg,2026-07-10,2026-10-10
+GP 956-482,Hino,700 Series,2019,Andile Zulu,active,289400,diesel,6.7,32,18.7,Pretoria,Pretoria-Polokwane,2026-02-18,2026-08-18
