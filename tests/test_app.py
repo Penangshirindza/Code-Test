@@ -10,7 +10,7 @@ from fleet_data import build_stats, load_trucks, maintenance_status
 
 def test_load_trucks_parses_types():
     trucks = load_trucks()
-    assert len(trucks) == 15
+    assert len(trucks) == 10
     t = trucks[0]
     assert isinstance(t["mileage"], int)
     assert isinstance(t["fuel_efficiency_mpg"], float)
@@ -36,8 +36,8 @@ def test_maintenance_status_ok():
 def test_build_stats_totals():
     trucks = load_trucks()
     stats = build_stats(trucks)
-    assert stats["total_trucks"] == 15
-    assert sum(stats["by_status"].values()) == 15
+    assert stats["total_trucks"] == 10
+    assert sum(stats["by_status"].values()) == 10
     assert stats["avg_mileage"] > 0
 
 
@@ -45,7 +45,7 @@ def test_api_trucks_endpoint():
     client = app.test_client()
     res = client.get("/api/trucks")
     assert res.status_code == 200
-    assert len(res.get_json()) == 15
+    assert len(res.get_json()) == 10
 
 
 def test_api_trucks_status_filter():

@@ -58,7 +58,10 @@ pytest
 
 - `data/trucks.csv` — fleet master data (make/model/year, driver, status,
   mileage, fuel efficiency, cargo capacity/load, location, route,
-  maintenance dates). Swap in your own CSV (same columns) for real fleet
+  maintenance dates). `truck_id` holds the truck's registration plate
+  (e.g. `GP 458-921`) — this is what recon matches collection records
+  against, so it must match the "Truck Reg" values used in uploaded
+  collection logs. Swap in your own CSV (same columns) for real fleet
   data.
 - `data/collections_sample.xlsx` — sample monthly collections log you can
   upload on the Collections page to try the BI dashboard and recon (it
