@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Truck Fleet Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Truck Fleet Dashboard</h1>
+    <p class="subtitle">Live overview of fleet status, mileage, and maintenance</p>
+  </header>
+
+  <main>
+    <section id="stats" class="stats-grid"></section>
+
+    <section class="alerts" id="alerts"></section>
+
+    <section class="table-section">
+      <div class="table-controls">
+        <label for="status-filter">Filter by status:</label>
+        <select id="status-filter">
+          <option value="">All</option>
+          <option value="active">Active</option>
+          <option value="maintenance">Maintenance</option>
+          <option value="idle">Idle</option>
+        </select>
+      </div>
+      <table id="truck-table">
+        <thead>
+          <tr>
+            <th>Truck ID</th>
+            <th>Make / Model</th>
+            <th>Driver</th>
+            <th>Status</th>
+            <th>Mileage</th>
+            <th>MPG</th>
+            <th>Cargo Util.</th>
+            <th>Location</th>
+            <th>Next Maintenance</th>
+          </tr>
+        </thead>
+        <tbody id="truck-table-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

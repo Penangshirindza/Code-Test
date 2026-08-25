@@ -1,0 +1,16 @@
+truck_id,make,model,year,driver,status,mileage,fuel_type,fuel_efficiency_mpg,cargo_capacity_tons,cargo_current_tons,current_location,route,last_maintenance,next_maintenance_due
+TRK-1001,Freightliner,Cascadia,2021,Maria Gomez,active,182340,diesel,7.2,22,18.5,Dallas TX,Dallas-Houston,2026-06-01,2026-09-01
+TRK-1002,Peterbilt,579,2019,James Carter,active,254110,diesel,6.8,20,19.0,Atlanta GA,Atlanta-Miami,2026-05-15,2026-08-15
+TRK-1003,Kenworth,T680,2022,Linda Park,maintenance,98230,diesel,7.5,22,0,Phoenix AZ,Phoenix-Denver,2026-08-10,2026-11-10
+TRK-1004,Volvo,VNL 860,2020,Tom Nguyen,active,301250,diesel,7.0,21,20.5,Chicago IL,Chicago-Detroit,2026-04-20,2026-07-20
+TRK-1005,Freightliner,Cascadia,2023,Sara Ali,active,45210,diesel,7.8,22,15.2,Seattle WA,Seattle-Portland,2026-07-01,2026-10-01
+TRK-1006,Mack,Anthem,2018,David Kim,idle,412300,diesel,6.2,19,0,Newark NJ,Newark-Boston,2026-03-10,2026-08-28
+TRK-1007,International,LT Series,2021,Ana Torres,active,167880,diesel,7.1,20,17.8,Denver CO,Denver-Salt Lake City,2026-06-15,2026-09-15
+TRK-1008,Peterbilt,389,2017,Robert Lee,maintenance,398650,diesel,6.0,18,0,Houston TX,Houston-San Antonio,2026-08-05,2026-08-30
+TRK-1009,Kenworth,W900,2020,Emily Chen,active,220150,diesel,6.9,22,21.0,Miami FL,Miami-Orlando,2026-05-28,2026-08-28
+TRK-1010,Volvo,VNR,2022,Chris Brown,active,76340,diesel,7.6,20,12.4,Portland OR,Portland-Seattle,2026-07-10,2026-10-10
+TRK-1011,Freightliner,Cascadia,2019,Nina Patel,idle,289400,diesel,6.7,21,0,Boston MA,Boston-Newark,2026-02-18,2026-08-18
+TRK-1012,International,ProStar,2023,Marcus Webb,active,32100,diesel,7.9,22,19.9,Salt Lake City UT,Salt Lake City-Denver,2026-07-22,2026-10-22
+TRK-1013,Mack,Pinnacle,2016,Olivia Scott,maintenance,455900,diesel,5.8,18,0,San Antonio TX,San Antonio-Houston,2026-08-12,2026-08-26
+TRK-1014,Kenworth,T880,2021,Henry Ford,active,155200,diesel,7.0,20,16.6,Detroit MI,Detroit-Chicago,2026-06-05,2026-09-05
+TRK-1015,Peterbilt,567,2020,Grace Lin,active,198760,diesel,6.9,22,20.1,Orlando FL,Orlando-Miami,2026-05-01,2026-08-01
